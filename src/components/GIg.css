@@ -1,0 +1,10 @@
+#gig{
+  background-color: lightgray;
+  padding: 10px;
+  margin: 10px;
+  max-width: 400px;
+  border-radius: 15px;
+}
+#logo{
+  max-width: 250px;
+}

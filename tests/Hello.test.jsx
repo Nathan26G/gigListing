@@ -1,6 +1,6 @@
 import { screen, render } from "@testing-library/react";
 
-import Hello from "../src/components/Hello";
+import Hello from "../src/components/Gig";
 
 describe("Hello", () => {
   it("Should render a h1 with the correct name", () => {
